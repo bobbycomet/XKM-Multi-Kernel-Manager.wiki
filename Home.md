@@ -38,7 +38,6 @@ sudo apt update && sudo apt install \
     policykit-1
 ```
 
-<html><head><style type="text/css"><!--br {mso-data-placement:same-cell;}--></style></head><body>
 
 Distro / Base | Version | Status | Notes
 -- | -- | -- | --
