@@ -39,6 +39,7 @@ sudo apt update && sudo apt install \
 ```
 
 <html><head><style type="text/css"><!--br {mso-data-placement:same-cell;}--></style></head><body>
+
 Distro / Base | Version | Status | Notes
 -- | -- | -- | --
 Ubuntu | 22.04 LTS (Jammy) | ✓ Supported | All packages available
