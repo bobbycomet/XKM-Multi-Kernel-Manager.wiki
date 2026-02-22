@@ -52,6 +52,8 @@ Ubuntu | 20.04 LTS (Focal) | ✗ Not supported | libadwaita not available
 
 </body></html>
 
+---
+
 ## Architecture
 
 XKM is structured around three layers:
