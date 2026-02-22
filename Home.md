@@ -36,6 +36,7 @@ sudo apt update && sudo apt install \
     gir1.2-adw-1 \
     libadwaita-1-0 \
     policykit-1
+```
 
 <html><head><style type="text/css"><!--br {mso-data-placement:same-cell;}--></style></head><body>
 Distro / Base | Version | Status | Notes
