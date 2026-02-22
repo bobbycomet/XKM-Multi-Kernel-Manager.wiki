@@ -51,7 +51,6 @@ Kubuntu / Xubuntu / Lubuntu | 22.04 or newer | ✓ Supported | —
 elementary OS | 7.x | ✓ Should work | Based on Ubuntu 22.04
 Ubuntu | 20.04 LTS (Focal) | ✗ Not supported | libadwaita not available
 
-</body></html>
 
 ---
 
