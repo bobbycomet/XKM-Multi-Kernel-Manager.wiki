@@ -211,6 +211,6 @@ Ubuntu | 20.04 LTS (Focal) | Not supported | Ships Python 3.8, below the 3.10 mi
 <h2>Self-Tests</h2>
 <p>XKM includes a suite of unit tests that can be run without a display, a running desktop, or any apt packages installed. They cover the classification functions (<code>is_xanmod_name</code>, <code>is_liquorix_name</code>, <code>is_generic_kernel_name</code>), the flavor extractor, the kernel version regex, and the update checker's version comparison logic.</p>
 <p>Run them with:</p>
-<pre><code class="language-bash">python3 XKM --test
+<pre><code class="language-bash">xkm --test
 </code></pre>
 <p>The tests use Python's built-in <code>unittest</code> module and exit with code 0 on success or 1 on failure, making them suitable for use in CI pipelines. They are pure logic tests, no PyQt6, no apt cache, no filesystem access, so they run in any environment that has Python 3 available.</p></body></html>
